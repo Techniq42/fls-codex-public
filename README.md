@@ -1,8 +1,10 @@
-# fls-codex-public
+# fls-codex
 
 **Architect-facing open-source canon** for the Fellowship of Living Systems / Regenerative Impact Alliance. This repo is intentionally public so anyone trying to set up similar community-of-practice infrastructure can borrow the open-source pieces they need.
 
 This is the **Architect** side of the sorting hat. The goal is to surface what you'd need to wire your own community node — not to lock it up.
+
+> See [`TRANSPARENCY.md`](./TRANSPARENCY.md) for the full layered-visibility model and what is and isn't gated, and why.
 
 ## What lives here
 
@@ -21,19 +23,18 @@ This is the **Architect** side of the sorting hat. The goal is to surface what y
 
 - Build prompts and strategic edge synthesis (private)
 - The 157-page Regen Retrainer source-of-truth (private; public mirror lives at `Techniq42/regen-retrainer`)
-- Operational orchestration (private; lives in `fls-n8n-private` and `fls-supabase-core`)
+- Operational orchestration secrets / live credentials (private)
 
 ## Companion structure
 
 | Repo | Role | Visibility |
 | --- | --- | --- |
-| `fls-codex-public` | Architect canon | Public |
+| `fls-codex` | Architect canon | Public |
 | `regen-retrainer` | 157-page Regen Retrainer Prompt distribution | Public |
 | `livingsys` | Edge Runner Gateway front-end (Lovable-rendered) | Public |
+| `fls-ghl-infrastructure` | GHL marketing-stack mapping | Public |
 | `fls-companion-brain` | Internal canon, build prompts, retrainer source-of-truth | Private |
-| `fls-supabase-core` | Canonical migrations + edge functions | Private |
-| `fls-n8n-private` | n8n automation engine | Private |
-| `fls-ghl-infrastructure` | GHL marketing infra | Private |
+| `fls-n8n-private` | n8n automation engine exports (live webhook URLs) | Private |
 
 ## The HWR lens
 
@@ -41,14 +42,29 @@ Everything here classifies against three axes:
 
 - **Health** — physical, mental, spiritual
 - **Wealth** — income, assets, operations
-- **Relationship** — self, intimate, community, institution
+- **Relationship** — self, others, place
 
-HWR is not a frame to push onto people — it's a lens to figure out *what they actually need* before deciding whether to say anything at all.
+HWR is the routing dimension that decides what tool / story / response level fits a given moment in a given room.
 
-## Default response level: silence
+## The three pedigrees
 
-The routing logic defaults to silence. Escalation to comment / reply / tool-link / story-link only happens when the room's connection pattern and the contact's relationship arc support it.
+The codex synthesizes three operating lineages:
 
-## License
+- **Regenerative** — living-systems thinking, ecological design.
+- **Military** — operational discipline, mission planning, AAR.
+- **Edgerunner** — frontier-builder pragmatism, leverage hacking.
 
-TBD — will land as something permissive but with an attribution clause that respects the regenerative attribution norms.
+The Regen Retrainer prompt is the AI-facing distillation of this synthesis.
+
+## How to use this
+
+1. Install the [Regen Retrainer](https://github.com/Techniq42/regen-retrainer) in your AI of choice.
+2. Read `MASTER_CODEX.md` for orientation.
+3. Pick a room you actually live in. Read the matching `voice_examples/` and `context_lenses/`.
+4. Compile your own prompt for that room from `routing_logic.md`.
+5. Run it. Tell us what's missing.
+
+## Maintained by
+
+Fellowship of Living Systems (FLS) — the 501(c)(3) IP vault and stewardship vehicle.
+Regenerative Impact Alliance (RIA) — the education and tooling arm.
